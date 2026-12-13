@@ -12,7 +12,7 @@ PROJECTS = [
          tags=["Self-hosted","Docker","Offline-first"],
          open="https://questbee.github.io/page/", repo="https://github.com/Questbee/community"),
     dict(id="image-editor", emoji="🎨", name="image-editor", accent="#7C5CFC",
-         img="assets/projects/image-editor.png",
+         img="assets/projects/image-editor.jpg",
          tagline="Photoshop-grade photo editing, phone-app simple",
          desc="Erase people, edit only part of a picture, curves, colour grading, reshape and film looks — with AI (SAM + LaMa) — that always saves at full original resolution, non-destructively.",
          tags=["Python","PyQt6","OpenCV","AI"],
