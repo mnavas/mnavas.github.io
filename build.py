@@ -89,6 +89,12 @@ PROJECTS = [
          desc="A local <a href='https://modelcontextprotocol.io' style='color:inherit;text-decoration:underline'>MCP</a> server that gives Claude — or any MCP client — reliable kitchen tools: unit conversion, ingredient weight⇄volume by density (how many grams is a tablespoon of salt?), counts⇄weight (2 eggs → 100 g), temperature &amp; oven (°C/°F/gas mark/fan), recipe scaling, baker's percentages, save &amp; cook from your own recipe library, plus a private cooking assistant powered by your own Ollama models. 51 tools, no API keys, nothing leaves your machine.",
          tags=["Python","MCP","Ollama","Local"],
          open="https://mnavas.github.io/recipe-mcp/", repo="https://github.com/mnavas/recipe-mcp"),
+    dict(id="game-recorder", emoji="🎮", name="Game Recorder", accent="#E01B24",
+         img="assets/projects/game-recorder.png",
+         tagline="Record & stream your console games on Linux",
+         desc="Elgato never made Linux software for the HD60 S capture card — so here's the remote: start the card, record 1080p60 with game audio, pause, drop markers that become chapters, take screenshots and go live on Twitch or YouTube without ever risking the recording. Works with Secure Boot on, thanks to a signed community driver.",
+         tags=["Python","GTK4","ffmpeg","Linux"],
+         open="https://mnavas.github.io/game-recorder/", repo="https://github.com/mnavas/game-recorder"),
 ]
 
 BOOK = dict(id="book", emoji="📖", name="User Story", accent="#1F7A8C",
