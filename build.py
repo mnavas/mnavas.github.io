@@ -95,6 +95,12 @@ PROJECTS = [
          desc="Elgato never made Linux software for the HD60 S capture card — so here's the remote: start the card, record 1080p60 with game audio, pause, drop markers that become chapters, take screenshots and go live on Twitch or YouTube without ever risking the recording. Works with Secure Boot on, thanks to a signed community driver.",
          tags=["Python","GTK4","ffmpeg","Linux"],
          open="https://mnavas.github.io/game-recorder/", repo="https://github.com/mnavas/game-recorder"),
+    dict(id="usb-backup", emoji="💾", name="USB Backup", accent="#26A269",
+         img="assets/projects/usb-backup.png",
+         tagline="Plug in your USB drive. Your folders are backed up.",
+         desc="A small GNOME app that backs up your folders to a USB drive the moment you plug it in, then shows exactly what it did — every file, folder by folder. Add folders by dropping them on the window, skip what can be rebuilt (virtualenvs, node_modules, caches) with one switch, and check what would change before copying. rsync underneath, careful with FAT32 sticks.",
+         tags=["Python","GTK4","rsync","Linux"],
+         open="https://mnavas.github.io/usb-backup/", repo="https://github.com/mnavas/usb-backup"),
 ]
 
 BOOK = dict(id="book", emoji="📖", name="User Story", accent="#1F7A8C",
