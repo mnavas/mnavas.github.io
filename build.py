@@ -8,7 +8,7 @@ PROJECTS = [
     dict(id="questbee", emoji="🐝", name="Questbee", accent="#E0A21A",
          img="assets/projects/questbee.jpg",
          tagline="Surveys & field data collection, on your own servers",
-         desc="A self-hosted, offline-first data collection platform — build forms in the browser, collect on Android with no internet, and sync when connectivity returns. Full data sovereignty, no per-submission fees, one <code>docker-compose up</code>.",
+         desc="A self-hosted, offline-first data collection platform — build forms in the browser, collect on Android with no internet, and sync when connectivity returns. The dashboard shows answers this week, a 14-day activity chart and a setup checklist from first project to first answer. Full data sovereignty, no per-submission fees.",
          tags=["Self-hosted","Docker","Offline-first"],
          open="https://questbee.github.io/page/", repo="https://github.com/Questbee/community"),
     dict(id="image-editor", emoji="🎨", name="image-editor", accent="#7C5CFC",
