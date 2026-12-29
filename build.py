@@ -5,73 +5,85 @@ import html, pathlib
 OUT = pathlib.Path(__file__).resolve().parent / "index.html"
 
 PROJECTS = [
-    dict(id="questbee", emoji="🐝", name="Questbee", accent="#E0A21A",
+    dict(id="questbee", install="https://questbee.github.io/page/#install",
+         emoji="🐝", name="Questbee", accent="#E0A21A",
          img="assets/projects/questbee.jpg",
          tagline="Surveys & field data collection, on your own servers",
          desc="A self-hosted, offline-first data collection platform — build forms in the browser, collect on Android with no internet, and sync when connectivity returns. The dashboard shows answers this week, a 14-day activity chart and a setup checklist from first project to first answer. Full data sovereignty, no per-submission fees.",
          tags=["Self-hosted","Docker","Offline-first"],
          open="https://questbee.github.io/page/", repo="https://github.com/Questbee/community"),
-    dict(id="quizbuilder", emoji="📝", name="QuizBuilder", accent="#F59400",
+    dict(id="quizbuilder", install="https://mnavas.github.io/quizbuilder-page/#deploy",
+         emoji="📝", name="QuizBuilder", accent="#F59400",
          img="assets/projects/quizbuilder.jpg",
          tagline="Tests, live quiz games and practice for your classroom",
          desc="Write a test once and use it three ways: share it with students for a score, play it as a live game on the projector while phones answer, or open it for practice. Rich questions with audio and video, auto-scoring and grading — fully self-hosted with Docker.",
          tags=["Self-hosted","Docker","Web"],
-         open="https://mnavas.github.io/quizbuilder/", repo="https://github.com/mnavas/quizbuilder"),
-    dict(id="taximeter", emoji="🚕", name="Taximeter", accent="#F5B301",
+         open="https://mnavas.github.io/quizbuilder-page/", repo="https://github.com/mnavas/quizbuilder"),
+    dict(id="taximeter", install="https://mnavas.github.io/taximeter/empresas.html#instalar",
+         emoji="🚕", name="Taximeter", accent="#F5B301",
          img="assets/projects/taximeter.jpg",
          tagline="What should your taxi cost? And a control room for taxi cooperatives",
          desc="Taxi fares with their sources for cities in Ecuador and Colombia, and a page that measures your ride with the phone's GPS so you can check the charge; your location never leaves the phone. For taxi cooperatives, a self-hosted control room: live map, ride requests, their own fares, and reports per driver. No commission per ride. Open MIT server.",
          tags=["Self-hosted","Docker","PostGIS","Mobile"],
          open="https://mnavas.github.io/taximeter/", repo="https://github.com/mnavas/taximeter"),
-    dict(id="bustracker", emoji="🚌", name="BusTracker", accent="#F6B900",
+    dict(id="bustracker", install="https://mnavas.github.io/bustracker/#instalar",
+         emoji="🚌", name="BusTracker", accent="#F6B900",
          img="assets/projects/bustracker.jpg",
          tagline="Who got on the school bus and who got off, confirmed by a person",
          desc="For small school-transport companies in Ecuador. The adult on the bus marks each child from a phone's browser, families see it at once, and the office keeps a printable record of every trip. GPS alone never says a child got home: it asks. Children's data stays on the company's own server. Open MIT server, in Spanish.",
          tags=["Self-hosted","Docker","PostGIS","Mobile"],
          open="https://mnavas.github.io/bustracker/", repo="https://github.com/mnavas/bustracker"),
-    dict(id="elgatomenu", emoji="🐱", name="ElGatoMenu", accent="#E2552C",
+    dict(id="elgatomenu", install="https://mnavas.github.io/elgatomenu-page/#install",
+         emoji="🐱", name="ElGatoMenu", accent="#E2552C",
          img="assets/projects/elgatomenu.jpg",
          tagline="QR ordering for restaurants, and a daily close against the bank",
          desc="Customers scan the code on their table and order from their phone, with options and notes. The kitchen sees it at once, staff collect the whole table in one step, and at closing time every digital payment is ticked off against the bank, because a receipt photo can be faked. Built for small restaurants in Ecuador; runs on their own computer with Docker, no monthly fee.",
          tags=["Self-hosted","Docker","Web"],
          open="https://mnavas.github.io/elgatomenu-page/", repo="https://github.com/mnavas/elgatomenu"),
-    dict(id="gametable", emoji="🎲", name="GameTable", accent="#6366F1",
+    dict(id="gametable", install="https://mnavas.github.io/gametable/#selfhost",
+         emoji="🎲", name="GameTable", accent="#6366F1",
          img="assets/projects/gametable.jpg",
          tagline="Self-hosted virtual tabletop for D&D",
          desc="Run your own Dungeons &amp; Dragons tabletop — maps with fog of war, tokens with custom art, hidden stats only the DM sees, a dice builder with saved rolls like &ldquo;Sword attack&rdquo;, and an invite link or QR code that drops players' phones into the scene with no account. Comes with a ready-to-play one-shot. One <code>docker-compose up</code>, your data stays yours.",
          tags=["Self-hosted","Docker","FastAPI","Next.js"],
          open="https://mnavas.github.io/gametable/", repo="https://github.com/mnavas/gametable"),
-    dict(id="nano-bot", emoji="🤖", name="nano-bot", accent="#12B39B",
+    dict(id="nano-bot", install="https://habitas-games.github.io/nano-bot-python/#start",
+         emoji="🤖", name="nano-bot", accent="#12B39B",
          img="assets/projects/nano-bot.png",
          tagline="An AI programming competition inside the human body",
          desc="Write a single Python strategy to command a fleet of nanobots across living tissue — collect energy, claim Habitas Points, and outscore your opponent over 1500 turns. A Habitas Games project.",
          tags=["Python","pygame","AI contest"],
          open="https://habitas-games.github.io/nano-bot-python/", repo="https://github.com/Habitas-Games/nano-bot-python"),
-    dict(id="image-editor", emoji="🎨", name="image-editor", accent="#7C5CFC",
+    dict(id="image-editor", install="https://mnavas.github.io/image-editor/#install",
+         emoji="🎨", name="image-editor", accent="#7C5CFC",
          img="assets/projects/image-editor.jpg",
          tagline="Photoshop-grade photo editing, phone-app simple",
          desc="Erase people, edit only part of a picture, curves, colour grading, reshape and film looks — with AI (SAM + LaMa) — that always saves at full original resolution, non-destructively.",
          tags=["Python","PyQt6","OpenCV","AI"],
          open="https://mnavas.github.io/image-editor/", repo="https://github.com/mnavas/image-editor"),
-    dict(id="recipe-mcp", emoji="🍯", name="recipe-mcp", accent="#E08A1E",
+    dict(id="recipe-mcp", install="https://mnavas.github.io/recipe-mcp/#install",
+         emoji="🍯", name="recipe-mcp", accent="#E08A1E",
          img="assets/projects/recipe-mcp.jpg",
          tagline="Your cookbook, with Claude in the kitchen",
          desc="A local cookbook for your recipes and the books you write: scale and convert live with each ingredient measured the way cooks do, cook mode with timers on your phone, photos of the dish and each step, and Ask Claude beside the recipe. Write a cookbook with chapters and a house style, then export to PDF, Markdown or a shareable package. Underneath is a local <a href='https://modelcontextprotocol.io' style='color:inherit;text-decoration:underline'>MCP</a> server with 68 kitchen-math tools any MCP client can use. Your recipes never leave your machine.",
          tags=["Python","MCP","Web app","Local"],
          open="https://mnavas.github.io/recipe-mcp/", repo="https://github.com/mnavas/recipe-mcp"),
-    dict(id="videobuilder", emoji="🎬", name="VideoBuilder", accent="#F5731F",
+    dict(id="videobuilder", install="https://mnavas.github.io/videobuilder/#install",
+         emoji="🎬", name="VideoBuilder", accent="#F5731F",
          img="assets/projects/videobuilder.png",
          tagline="A simple timeline video editor & slideshow maker",
          desc="Build videos from clips and photos on one simple timeline — drag, trim, crossfade, add titles and music, and export to MP4 with ffmpeg.",
          tags=["Python","PySide6","ffmpeg"],
          open="https://mnavas.github.io/videobuilder/", repo="https://github.com/mnavas/videobuilder"),
-    dict(id="image-selector", emoji="🗂", name="image-selector", accent="#14B8A6",
+    dict(id="image-selector", install="https://mnavas.github.io/image-selector/#install",
+         emoji="🗂", name="image-selector", accent="#14B8A6",
          img="assets/projects/image-selector.jpg",
          tagline="Keyboard-driven photo triage & editing",
          desc="Browse, sort, and edit photos without leaving the keyboard — 30 film & camera looks, AI-assisted edits via Claude or Ollama, fully non-destructive.",
          tags=["Python","PyQt6","AI"],
          open="https://mnavas.github.io/image-selector/", repo="https://github.com/mnavas/image-selector"),
-    dict(id="instax-printing", emoji="🖼", name="instax-printing", accent="#E5397E",
+    dict(id="instax-printing", install="https://mnavas.github.io/instax-printing/#install",
+         emoji="🖼", name="instax-printing", accent="#E5397E",
          img="assets/projects/instax-printing.png",
          tagline="Three instax minis on one 4R print",
          desc="Arrange three photos as instax-mini cards on a single print-ready 4R (15×10 cm) sheet — real white border and cut marks. Three instax for the price of one photo.",
@@ -83,7 +95,8 @@ PROJECTS = [
          desc="Point it at an album folder and it does the whole job in one command — canonical MusicBrainz metadata, Cover Art Archive artwork, FLAC→MP3 320, clean ID3 tags, USB upload — and it never leaves a duplicate artist behind.",
          tags=["Python","MTP","MusicBrainz"],
          open="https://mnavas.github.io/zune-manager/", repo="https://github.com/mnavas/zune-manager"),
-    dict(id="audio-transcriber", emoji="🎙", name="audio-transcriber", accent="#4F46E5",
+    dict(id="audio-transcriber", install="https://mnavas.github.io/audio-transcriber/#install",
+         emoji="🎙", name="audio-transcriber", accent="#4F46E5",
          img="assets/projects/audio-transcriber.jpg",
          tagline="Offline transcription with speaker labels",
          desc="Turn conversation recordings into accurate, speaker-labeled text — in Spanish, English and Japanese — fully offline. Whisper (faster-whisper) transcribes while pyannote figures out who said what. In the desktop app, drop in a folder of recordings, watch the text appear line by line, click any line to hear it, name the speakers and fix words; or use the CLI. Exports txt, srt, vtt and json; nothing ever leaves your machine.",
@@ -112,6 +125,9 @@ BOOK = dict(id="book", emoji="📖", name="User Story", accent="#1F7A8C",
 def slide(p, i):
     flip = " flip" if i % 2 else ""
     tags = "".join(f'<span class="tag">{html.escape(t)}</span>' for t in p["tags"])
+    # Projects with an `install` link run on every system; the others are Linux only
+    runs = (f'<p class="runs">💻 Runs on <b>Windows</b>, <b>Mac</b> and <b>Linux</b> · <a href="{p["install"]}" target="_blank" rel="noopener">How to install</a></p>'
+            if p.get("install") else '<p class="runs">🐧 Linux only</p>')
     return f'''
   <section class="slide project{flip}" id="{p['id']}" style="--accent:{p['accent']}">
     <div class="inner">
@@ -124,6 +140,7 @@ def slide(p, i):
         <h2><span class="emoji">{p['emoji']}</span>{html.escape(p['name'])}</h2>
         <p class="tagline">{html.escape(p['tagline'])}</p>
         <p class="desc">{p['desc']}</p>
+        {runs}
         <div class="tags">{tags}</div>
         <div class="links">
           <a class="open" href="{p['open']}" target="_blank" rel="noopener">Open&nbsp;→</a>
@@ -218,6 +235,8 @@ img{{max-width:100%;display:block}}
 .meta .desc{{font-size:1rem;color:var(--muted);line-height:1.7;max-width:46ch}}
 .meta .desc.quote{{font-style:italic;font-size:1.15rem;color:var(--ink);border-left:3px solid var(--accent);padding-left:1rem}}
 .meta .desc code{{background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--ink);padding:.1em .4em;border-radius:5px;font-family:'JetBrains Mono',monospace;font-size:.85em}}
+.meta .runs{{font-size:.92rem;color:var(--ink);margin-top:.9rem}}
+.meta .runs a{{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--accent)}}
 .meta .tags{{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem}}
 .tag{{font-size:.72rem;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);padding:3px 10px;border-radius:999px;font-family:'JetBrains Mono',monospace}}
 .links{{display:flex;gap:.75rem;margin-top:1.4rem}}
@@ -296,7 +315,7 @@ footer a{{color:#cfcdd8;font-size:.82rem}} footer a:hover{{color:#fff}}
     <span class="eyebrow">👋 Free &amp; open source</span>
     <h1>I build small, useful apps that <span class="hl">respect your data</span>.</h1>
     <p>Desktop and self-hosted tools — no accounts, no cloud, no telemetry. Everything runs on your own machine. Scroll to explore.</p>
-    <div class="meta-row"><span>🖥 Desktop &amp; self-hosted</span><span>🔒 100% local</span><span>🐍 Python · Qt · Docker</span></div>
+    <div class="meta-row"><span>💻 Windows, Mac &amp; Linux</span><span>🖥 Desktop &amp; self-hosted</span><span>🔒 100% local</span><span>🐍 Python · Qt · Docker</span></div>
   </div>
   <a class="scrollhint" href="#{PROJECTS[0]['id']}"><span>Scroll</span><span>↓</span></a>
 </section>
