@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mnavas.github.io/quizbuilder-page/sitemap.xml
