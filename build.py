@@ -16,7 +16,7 @@ PROJECTS = [
          emoji="📝", name="QuizBuilder", accent="#F59400",
          img="assets/projects/quizbuilder.jpg",
          tagline="Questions for anything: practise, play, test, ask",
-         desc="Free, for study, home and work. Practise for an exam, play trivia on the living room TV with phones as buttons, test a class or a seminar, train a team, or run a survey or a 360 review with totals by area. Try it in your browser with nothing to install, or put it on your computer so every phone can answer, with paper tests read by your phone. In English and Spanish.",
+         desc="Free, for study, home and work. Practise for an exam, play trivia on the living room TV with phones as buttons, test a class or a seminar, train a team, or run a survey with averages by area. Try it in your browser with nothing to install, or put it on your computer so every phone can answer, with paper tests read by your phone. In English and Spanish.",
          tags=["Self-hosted","Docker","Web"],
          open="https://mnavas.github.io/quizbuilder-page/", repo="https://github.com/mnavas/quizbuilder"),
     dict(id="taximeter", install="https://mnavas.github.io/taximeter/empresas.html#instalar",
