@@ -58,7 +58,7 @@ PROJECTS = [
          emoji="🧹", name="Dustbot", accent="#12A37A",
          img="assets/projects/dustbot.jpg",
          tagline="Teach a blind vacuum robot to clean your house",
-         desc="A programming game for people who have never programmed, and for those who do it every day. You write the robot's brain in Python, and it only knows what its sensors say. Eleven lessons, a guide that starts from zero, and <a href='https://habitas-games.github.io/dustbot/contest.html' style='color:inherit;text-decoration:underline'>competitions</a> in rooms nobody has seen, for friends or a class. In English and Spanish. A Habitas Games project.",
+         desc="A programming game for people who have never programmed, and for those who do it every day. <a href='https://habitas-games.github.io/dustbot/play.html' style='color:inherit;text-decoration:underline'>Play it in your browser</a>, with nothing to install: you write the robot's brain in Python, and it only knows what its sensors say. Eleven lessons, a book that starts from zero, <a href='https://habitas-games.github.io/dustbot/class.html' style='color:inherit;text-decoration:underline'>lessons as links for a class</a>, and <a href='https://habitas-games.github.io/dustbot/contest.html' style='color:inherit;text-decoration:underline'>competitions</a> in rooms nobody has seen, for friends or a class. In English and Spanish. A Habitas Games project.",
          tags=["Python","pygame","Learn to code","Contest"],
          open="https://habitas-games.github.io/dustbot/", repo="https://github.com/Habitas-Games/dustbot"),
     dict(id="image-editor", install="https://mnavas.github.io/image-editor/#install",
